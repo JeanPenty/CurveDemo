@@ -1,0 +1,1855 @@
+﻿<SOUI name="mainWindow" 
+	  title="@string/title" 
+	  bigIcon="ICON_LOGO:32" 
+	  smallIcon="ICON_LOGO:16" 
+	  margin="5,5,5,5"  
+	  resizable="1" 
+	  wndType="appMain"
+	  appWnd="1"
+	  translucent="1">
+  <root skin="_skin.sys.wnd.bkgnd" cache="1"  width="950" height="550" >
+    <caption pos="0,0,-0,30" show="1" font="adding:0">
+      <icon pos="10,8" src="ICON_LOGO:16"/>
+      <text pos="29,9">@string/title</text>
+      <imgbtn name="btn_close" skin="_skin.sys.btn.close"    pos="-45,0" tip="close" animate="1"/>
+      <imgbtn name="btn_max" skin="_skin.sys.btn.maximize"  pos="-83,0" animate="1" />
+      <imgbtn name="btn_restore" skin="_skin.sys.btn.restore"  pos="-83,0" show="0" animate="1" />
+      <imgbtn name="btn_min" skin="_skin.sys.btn.minimize" pos="-121,0" animate="1" />
+    </caption>
+	  <caption pos="5,[2,-5,-5" colorBkgnd="#CCCCCC">
+		  <caption pos="10,10,-10,-10" colorBkgnd="#CCCCCC" font="face:微软雅黑,size:12">
+			  <tabctrl font="face:微软雅黑,size:14" name="tab_curve" pos="0,[0,-0,-0" tabHeight="25" colorBkgnd="#CCCCCC"  focusable="0">
+				  <page title="C">
+					  <caption pos="0,0,@450,@450">
+						  <CurveCtrl name="curve_c" pos="0,0,-0,-0"/>
+					  </caption>
+					  <caption layout="vbox" pos="[10,{0,-5,-5" font="face:微软雅黑,size:12">
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">97%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_97" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">98%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_98" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">99%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_99" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">100%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_100" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2" >93%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_93" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">94%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_94" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">95%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_95" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">96%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_96" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">85%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_85" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">90%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_90" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">91%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_91" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">92%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_92" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">65%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_65" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">70%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_70" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">75%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_75" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">80%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_80" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">45%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_45" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">50%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_50" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">55%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_55" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">60%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_60" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">25%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_25" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">30%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_30" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">35%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_35" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">40%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_40" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">9%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_9" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">10%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_10" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">15%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_15" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">20%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_20" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">5%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_5" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">6%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_6" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">7%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_7" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">8%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_8" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">1%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_1" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">2%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_2" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">3%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_3" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">4%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_4" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+					  </caption>
+				  </page>
+				  <page title="M">
+					  <caption pos="0,0,@450,@450">
+						  <CurveCtrl name="curve_m" pos="0,0,-0,-0"/>
+					  </caption>
+					  <caption layout="vbox" pos="[10,{0,-5,-5" font="face:微软雅黑,size:12">
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">97%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_97" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">98%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_98" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">99%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_99" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">100%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_100" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">93%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_93" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">94%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_94" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">95%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_95" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">96%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_96" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">85%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_85" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">90%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_90" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">91%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_91" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">92%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_92" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">65%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_65" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">70%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_70" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">75%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_75" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">80%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_80" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">45%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_45" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">50%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_50" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">55%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_55" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">60%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_60" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">25%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_25" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">30%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_30" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">35%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_35" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">40%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_40" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">9%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_9" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">10%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_10" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">15%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_15" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">20%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_20" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">5%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_5" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">6%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_6" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">7%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_7" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">8%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_8" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">1%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_1" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">2%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_2" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">3%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_3" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">4%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_4" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+					  </caption>
+				  </page>
+				  <page title="Y">
+					  <caption pos="0,0,@450,@450">
+						  <CurveCtrl name="curve_y" pos="0,0,-0,-0"/>
+					  </caption>
+					  <caption layout="vbox" pos="[10,{0,-5,-5" font="face:微软雅黑,size:12">
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">97%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_97" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">98%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_98" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">99%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_99" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">100%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_100" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">93%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_93" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">94%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_94" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">95%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_95" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">96%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_96" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">85%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_85" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">90%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_90" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">91%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_91" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">92%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_92" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">65%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_65" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">70%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_70" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">75%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_75" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">80%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_80" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">45%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_45" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">50%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_50" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">55%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_55" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">60%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_60" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">25%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_25" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">30%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_30" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">35%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_35" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">40%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_40" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">9%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_9" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">10%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_10" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">15%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_15" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">20%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_20" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">5%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_5" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">6%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_6" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">7%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_7" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">8%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_8" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">1%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_1" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">2%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_2" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">3%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_3" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">4%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_4" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+					  </caption>
+				  </page>
+				  <page title="K">
+					  <caption pos="0,0,@450,@450">
+						  <CurveCtrl name="curve_k" pos="0,0,-0,-0"/>
+					  </caption>
+					  <caption layout="vbox" pos="[10,{0,-5,-5" font="face:微软雅黑,size:12">
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">97%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_97" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">98%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_98" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">99%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_99" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">100%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_100" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">93%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_93" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">94%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_94" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">95%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_95" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">96%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_96" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">85%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_85" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">90%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_90" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">91%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_91" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">92%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_92" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">65%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_65" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">70%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_70" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">75%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_75" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">80%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_80" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">45%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_45" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">50%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_50" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">55%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_55" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">60%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_60" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">25%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_25" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1">
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">30%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_30" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">35%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_35" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">40%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_40" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">9%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_9" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">10%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_10" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">15%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_15" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">20%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_20" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">5%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_5" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">6%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_6" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">7%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_7" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">8%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_8" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+						  <caption width="-2"  weight="1">
+							  <caption layout="hbox" pos="0,0,-0,-0">
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">1%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_1" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">2%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_2" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2">
+											  <text size="-2,-2">3%</text>
+										  </caption>
+										  <caption height="-2" weight="5" >
+											  <edit name="edit_3" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+										  <caption height="-2" weight="1" >
+										  </caption>
+									  </caption>
+								  </caption>
+								  <caption height="-2" weight="1">
+									  <caption layout="hbox" pos="0,0,-0,-0">
+										  <caption height="-2" weight="2" >
+											  <text size="-2,-2">4%</text>
+										  </caption>
+										  <caption height="-2" weight="5">
+											  <edit name="edit_4" inset="5,0,0,5" class="cls_edit" pos="0,12,-0,-12" password="0"  font="face:微软雅黑,size:12"/>
+										  </caption>
+									  </caption>
+								  </caption>
+							  </caption>
+						  </caption>
+					  </caption>
+				  </page>
+			  </tabctrl>
+		  </caption>
+
+    </caption>
+  </root>
+</SOUI>
